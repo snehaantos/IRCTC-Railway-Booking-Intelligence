@@ -1,15 +1,15 @@
 🚆 IRCTC – Railway Booking Intelligence System
-An interactive Power BI dashboard designed to analyze railway booking trends, passenger behavior, revenue performance, cancellations, and refunds.
+
+An interactive railway booking analytics dashboard using Power BI, MySQL and DAX.
 
 📌 Project Overview
-The IRCTC Railway Booking Intelligence System is a data analytics project that transforms railway booking data into meaningful business insights through interactive dashboards and visualizations.
-The project focuses on understanding booking performance, passenger patterns, payment trends, and cancellation behavior.
+A SQL + Power BI portfolio project designed to analyze railway bookings, passenger trends, revenue, payments, cancellations and refunds.
 
 🛠️ Tools & Technologies
-Power BI – Dashboard development and data visualization
-DAX – Measures and calculated insights
-MySQL – Database management and data preparation
-Microsoft Excel – Data handling and preparation
+Power BI 
+DAX 
+MySQL 
+Microsoft Excel 
 
 📊 Dashboard Pages
 
@@ -28,6 +28,25 @@ Booking cancellation trends
 Cancellation status analysis
 Refund performance
 
+🗄️ Database Structure
+
+Table                  Records
+
+Passengers             10,000
+
+Trains                 100
+
+Stations               150
+
+Routes                 500
+
+Bookings               100,000
+
+Payments               100,000
+
+Cancellations          Approx. 18,000
+
+
 🎯 Project Objectives
 Analyze railway reservation patterns.
 Identify passenger booking trends.
@@ -37,10 +56,14 @@ Present actionable insights through interactive dashboards.
 
 📁 Project Files
 
-IRCTC.pbix  -  Interactive Power BI dashboard
+irctc.pbix – Power BI dashboard
+
+IRCTC_Railway_Booking_Full_Database.sql – MySQL database script
+
+PNG files – Dashboard previews
 
 📌 Dataset Disclaimer
-This project uses synthetic educational data for demonstration and analytical purposes. It is not official IRCTC data.
+This project uses synthetic educational data. It is not official IRCTC data and contains no real passenger or transaction records.
 
 👨‍💻 Author
 B.Pharm Graduate | Aspiring Data Analyst
