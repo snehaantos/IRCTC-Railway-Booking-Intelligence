@@ -68,6 +68,5 @@ PNG files – Dashboard previews
 📌 Dataset Disclaimer
 This project uses synthetic educational data. It is not official IRCTC data and contains no real passenger or transaction records.
 
-👨‍💻 Author
-B.Pharm Graduate | Aspiring Data Analyst
+
 
