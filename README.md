@@ -7,8 +7,11 @@ A SQL + Power BI portfolio project designed to analyze railway bookings, passeng
 
 🛠️ Tools & Technologies
 Power BI 
+
 DAX 
+
 MySQL 
+
 Microsoft Excel 
 
 📊 Dashboard Pages
