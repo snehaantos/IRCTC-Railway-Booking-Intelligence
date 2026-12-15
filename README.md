@@ -14,22 +14,18 @@ MySQL
 
 Microsoft Excel 
 
-📊 Dashboard Pages
+
+📸 Dashboard Preview
 
 1. Executive Overview
-Overall booking performance
-Revenue and payment overview
-Key performance indicators
+<img width="696" height="389" alt="overview" src="https://github.com/user-attachments/assets/a38c1ef1-5a41-4b87-b629-68aa48359130" />
 
-2. Booking & Passenger Analytics
-Passenger booking patterns
-Train and station-level analysis
-Booking trends and distributions
+2. Booking Analysis
+<img width="696" height="391" alt="booking-analysis" src="https://github.com/user-attachments/assets/7417b215-293d-4a66-98bc-d771a0a0fba8" />
 
 3. Cancellation & Refund Analysis
-Booking cancellation trends
-Cancellation status analysis
-Refund performance
+<img width="695" height="392" alt="cancellation-analysis" src="https://github.com/user-attachments/assets/7fe630a2-1ef7-45dc-9358-fb7728f461ae" />
+
 
 🗄️ Database Structure
 
